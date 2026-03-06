@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.gameContainer{
+    width:100%;
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+
+    background-image: url("youssef-nabil-final-1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.player{
+    width:200px;
+    height:200px;
+
+    background-image: url("085fee23-9d9a-4aaf-8e85-46df5bd33b60.webp");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    position:absolute;
+    bottom:0;
+    left:50px;
+
+}
+
+.enemy{
+    width:200px;
+    height:200px;
+
+    background-image: url("4643b513-41ff-4481-8b30-ffb304d0cfd0.webp");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    position:absolute;
+    bottom:0;
+    right:-120px;
+
+    animation: enemyMove 3s linear infinite;
+
+}
+
+@keyframes enemyMove{
+
+    0%{
+        right:-120px;
+    }
+
+    100%{
+        right:100%;
+    }
+
+}
+
+.score{
+    position:absolute;
+    right:20px;
+    top:20px;
+    font-size:50px;
+    font-weight:bold;
+    color: white;
+}
+
+.gameOver{
+    position:absolute;
+    top:40%;
+    left:40%;
+    font-size:50px;
+    font-weight:bold;
+    color:red;
+    display:none;
+}
+
+/* Jump animation */
+
+.jump{
+    animation: jump 1.5s linear;
+}
+
+@keyframes jump{
+
+    0%{
+        bottom:0;
+    }
+
+    50%{
+        bottom:350px;
+    }
+
+    100%{
+        bottom:0;
+    }
+
+}
+
+/* Enemy movement */
+
+@keyframes enemyMove{
+
+    0%{
+        right:-100px;
+    }
+
+    100%{
+        right:100%;
+    }
+
+}
