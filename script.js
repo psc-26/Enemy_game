@@ -18,7 +18,7 @@ document.onkeydown = function(e){
 
         setTimeout(()=>{
             player.classList.remove('jump');
-        },600);
+        },1000);
     }
 
     if(e.key == "ArrowRight"){
@@ -50,7 +50,7 @@ setInterval(()=>{
     let offsetX = Math.abs(px - ex);
     let offsetY = Math.abs(py - ey);
 
-    if(offsetX < 100 && offsetY < 50){
+    if(offsetX < 50 && offsetY < 25){
 
         gameOver.style.display = "block";
         enemy.style.animation = "none";
@@ -72,5 +72,6 @@ setInterval(()=>{
         },1000);
 
     }
+
 
 },10);
